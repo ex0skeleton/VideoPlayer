@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VidWiz</string>
+    <string name="playback_channel_name">Video Playback</string>
+    <string name="playback_channel_desc">Controls for background and lock-screen video playback</string>
+</resources>
